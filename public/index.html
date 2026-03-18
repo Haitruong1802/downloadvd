@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Private Video Downloader</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <canvas id="canvas"></canvas>
+  <div class="wrap">
+    <div class="brand">
+      <img src="./logo.png" alt="Logo" class="brand-logo" />
+      <div class="brand-info">
+        <h1>Bux2 Video Downloader</h1>
+        <p>Dán link TikTok / YouTube / Pinterest / X(Twitter) / Facebook</p>
+      </div>
+    </div>
+
+    <div class="url-box">
+      <input id="url" type="text" placeholder="Dán URL vào đây..." />
+      <button type="button" id="pasteBtn" class="paste-btn">Dán</button>
+    </div>
+
+    <div class="quality-panel">
+      <div class="quality-item">
+        <label for="videoQuality">Chất lượng video</label>
+        <select id="videoQuality">
+          <option value="best">Tự động tốt nhất</option>
+        </select>
+      </div>
+
+      <div class="quality-item">
+        <label for="audioQuality">Chất lượng MP3</label>
+        <select id="audioQuality">
+          <option value="best">Tốt nhất</option>
+          <option value="128">128 kbps</option>
+          <option value="192">192 kbps</option>
+          <option value="320">320 kbps</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="infoBtn">Lấy thông tin</button>
+      <button id="videoBtn">Tải video</button>
+      <button id="audioBtn">Tải mp3</button>
+    </div>
+
+    <div id="result"></div>
+  </div>
+
+  <div id="loadingOverlay" class="loading-overlay hidden">
+    <div class="loading-box">
+      <img src="/load.gif" alt="Loading" class="loading-gif" />
+      <div class="loading-title">Đang xử lý...</div>
+      <div class="loading-text" id="loadingText">Vui lòng chờ một chút</div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+  <script src="./animation.js"></script>
+</body>
+</html>
